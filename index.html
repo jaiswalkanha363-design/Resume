@@ -210,9 +210,14 @@
     document.querySelector('.contact-foot span').textContent =
       `TARUN JAISWAL © ${new Date().getFullYear()}`;
   </script>
-  <audio autoplay loop>
-        <source src="music.mp3" type="audio/mpeg">
-    </audio>
+  <audio id="bgMusic" autoplay loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    const music = document.getElementById("bgMusic");
+    music.volume = 0.50; // 50% volume (moderate sound)
+</script>
 
 </body>
 </html>
