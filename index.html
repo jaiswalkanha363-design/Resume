@@ -210,13 +210,19 @@
     document.querySelector('.contact-foot span').textContent =
       `TARUN JAISWAL © ${new Date().getFullYear()}`;
   </script>
+
   <audio id="bgMusic" autoplay loop>
     <source src="music.mp3" type="audio/mpeg">
 </audio>
 
 <script>
     const music = document.getElementById("bgMusic");
-    music.volume = 0.20; // 20% volume (moderate sound)
+
+    music.volume = 0.05;
+
+    music.play().catch(error => {
+        console.log("Browser blocked autoplay:", error);
+    });
 </script>
 
 </body>
